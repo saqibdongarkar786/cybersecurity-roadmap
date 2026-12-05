@@ -20,7 +20,6 @@ Quick-reference command template for study and lab work.
 | `rm` | Remove files or directories | `rm temp.log` |
 
 ## Networking Commands
-## Networking Commands
 
 | Command | Description | Example |
 | :--- | :--- | :--- |
