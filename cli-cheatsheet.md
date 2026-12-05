@@ -35,3 +35,15 @@ Quick-reference command template for study and lab work.
 | `chown` | Change file owner and group | `chown user:group file.txt` |
 | `icacls` | View or modify Windows ACLs | `icacls file.txt` |
 | `whoami` | Print current user identity | `whoami` |
+
+## Windows & PowerShell
+
+| Command | Description | Example |
+| :--- | :--- | :--- |
+| `whoami /priv` | Display current user privileges and enabled/disabled status | `whoami /priv` |
+| `Get-Process` | List running processes, PIDs, CPU, and memory usage | `Get-Process \| Sort-Object WorkingSet64 -Descending \| Select-Object -First 10 Name, Id, CPU` |
+| `Get-Service` | Check the status of Windows background services | `Get-Service \| Where-Object {$_.Status -eq "Running"}` |
+| `Get-NetTCPConnection` | Inspect active TCP network connections and owning PIDs | `Get-NetTCPConnection -State Established` |
+| `Get-PSDrive -PSProvider Registry` | Show mounted Registry hives (`HKCU`, `HKLM`) | `Get-PSDrive -PSProvider Registry` |
+| `Get-ItemProperty` | Read values inside a Windows Registry key | `Get-ItemProperty -Path "HKCU:\Software\Microsoft\Windows\CurrentVersion\Run"` |
+| `resmon` | Launch Windows Resource Monitor for live CPU/network tracking | `resmon` |
